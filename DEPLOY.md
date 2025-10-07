@@ -71,6 +71,10 @@ npm install && npx prisma generate && npm run build
 npx prisma migrate deploy && npm run start:prod
 ```
 
+#### Для Render.com специально:
+- **Build Command**: `npm install && npx prisma generate && npm run build`
+- **Start Command**: `npx prisma migrate deploy && npm run start:prod`
+
 ### 4. Настройка домена
 
 Основной домен: `copywriting-ecourses.com`
